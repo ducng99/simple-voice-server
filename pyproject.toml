@@ -17,7 +17,7 @@ dependencies = [
     "torch",
     "torchaudio",
     "torchvision",
-    "transformers[sentencepiece,torch]>=5.22.1",
+    "transformers[sentencepiece,torch]>=5.27",
     "uvicorn",
 ]
 

@@ -1,6 +1,7 @@
 from typing import Dict, Optional, Type
 
 from models.cohere_stt import CohereSTT
+from models.cohere_transcribe_2_nano_stt import CohereTranscribe2NanoSTT
 from models.fluid_speech_stt import FluidSpeechSTT
 from models.kokoro_tts import KokoroTTS
 from models.qwen3_asr_stt import Qwen3ASRSTT
@@ -53,6 +54,7 @@ def list_tts_models() -> list[str]:
 
 
 register_stt(CohereSTT.model_id, CohereSTT)
+register_stt(CohereTranscribe2NanoSTT.model_id, CohereTranscribe2NanoSTT)
 register_stt(FluidSpeechSTT.model_id, FluidSpeechSTT)
 register_stt(Qwen3ASRSTT.model_id, Qwen3ASRSTT)
 register_stt(UnderdogBarkSTT.model_id, UnderdogBarkSTT)
