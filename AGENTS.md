@@ -88,7 +88,7 @@ Prefer `from x import y` over `import x` for used symbols. Lazy-import heavy dep
 
 ### Naming
 
-- Model classes: descriptive noun or model name, e.g. `CohereSTT`, `KokoroTTS`
+- Model classes: descriptive noun or model name, e.g. `CohereTranscribe2NanoSTT`, `KokoroTTS`
 - Module-level model identifiers: `MODEL_ID = "org/name"` (string constant)
 - Private registries: leading underscore, e.g. `_stt_registry`
 
