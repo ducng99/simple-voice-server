@@ -56,7 +56,7 @@ Example using curl:
 ```bash
 curl -X POST http://localhost:8000/v1/audio/transcriptions \
   -F "file=@audio.wav" \
-  -F "model=CohereLabs/cohere-transcribe-03-2026"
+  -F "model=CohereLabs/cohere-transcribe-2.0-nano"
 ```
 
 ### Generate Speech (TTS)
@@ -86,11 +86,9 @@ curl -X POST http://localhost:8000/v1/audio/speech \
 
 ### STT Models
 
-- **Cohere**: `CohereLabs/cohere-transcribe-03-2026` — Cohere's speech recognition model
 - **Cohere Transcribe 2 Nano**: `CohereLabs/cohere-transcribe-2.0-nano` — Cohere's 450M multilingual ASR model (14 languages, word timestamps, language detection); requires transformers ≥ 5.27
 - **Fluid Speech**: `FluidVoice-Labs/fluid-speech-pro` — Fluid Voice speech recognition model
 - **Qwen3 ASR**: `Qwen/Qwen3-ASR-1.7B-hf` — Qwen's multilingual speech recognition model
-- **Underdog Bark**: `ConwayResearch/Underdog-Bark-3.0-Pro` — Parakeet-based speech recognition model
 
 ### TTS Models
 
